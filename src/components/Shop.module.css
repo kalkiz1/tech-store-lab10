@@ -1,0 +1,17 @@
+.twoColumns { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr); gap:var(--gap); align-items:start; }
+.summary { margin:0 0 16px; display:flex; flex-direction:column; gap:14px; }
+.summary div { display:flex; justify-content:space-between; gap:12px; }
+.summary dt { color:var(--muted); }
+.summary dd { margin:0; font-weight:650; text-align:right; }
+.summary .total { border-top:1px solid var(--border); padding-top:16px; font-size:1.15rem; }
+.summary .total dt { color:var(--text); }
+.fullButton { margin-top:14px; width:100%; }
+.listHead { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:14px; }
+.listHead h2 { margin:0; }
+.cartRow { display:flex; align-items:center; flex-wrap:wrap; gap:12px; padding:16px 0; border-top:1px solid var(--border); }
+.thumb { width:70px; height:70px; object-fit:cover; background:var(--accent-soft); border-radius:8px; }
+.cartLabel { flex:1; min-width:100px; display:flex; flex-direction:column; gap:5px; overflow-wrap:anywhere; }
+.quantity { display:flex; align-items:center; gap:8px; }
+.quantity button { padding:7px 12px; }
+@media(max-width:1050px) { .twoColumns { grid-template-columns:1fr; } }
+@media(max-width:480px) { .cartRow { gap:8px; } .thumb { width:55px; height:55px; } }
